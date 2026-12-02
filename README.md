@@ -1,6 +1,4 @@
 <svg width="680" height="120" viewBox="0 0 680 120" xmlns="http://www.w3.org/2000/svg" role="img">
-  <title>Developer banner</title>
-  <desc>Minimalist banner showing name and role as a software developer</desc>
 
   <rect width="680" height="120" fill="#0d1117" rx="8"/>
 
@@ -8,10 +6,6 @@
   <rect x="48" y="30" width="2" height="60" fill="#58a6ff" opacity="0.7"/>
 
   <!-- Name -->
-  <text x="64" y="58" font-family="'Courier New', monospace" font-size="22" font-weight="700" fill="#e6edf3" letter-spacing="1">Erick Pérez</text>
-
-  <!-- Role -->
-  <text x="64" y="82" font-family="'Courier New', monospace" font-size="13" fill="#58a6ff" letter-spacing="2">SOFTWARE DEVELOPER · JAVA · BACKEND</text>
 
   <!-- Decorative dots top-right -->
   <circle cx="618" cy="38" r="3" fill="#58a6ff" opacity="0.3"/>
